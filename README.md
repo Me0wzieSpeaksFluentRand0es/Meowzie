@@ -5,4 +5,6 @@ This is like my second time celebrating this on online; my first made in Instagr
 .
 .
 .
-I did have this platform for ages but I never used the before unless it's for the nickname and I love the icon that displays to promote to my other accs. I'll have this under construction and there's more to do here plus updates if I don't commit any more procrastionation-
+I did have this platform for ages but I never used this before unless it's for the nickname and I love the icon that displays to promote to my other accs. I'll have this under construction because there's more to do here plus updates if I don't commit any more procrastionation-
+
+Take care and thank you for visiting.ᐟ<3
